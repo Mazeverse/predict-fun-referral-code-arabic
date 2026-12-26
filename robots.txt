@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://predict-fun-referral-code-arabic.vercel.app/sitemap.xml
